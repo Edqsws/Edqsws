@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @Edqsws
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-
-<!---
-Edqsws/Edqsws is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👋 Hi, I’m @Edqsws  
+- 👀 I’m interested in backend development and building server-side logic  
+- 🌱 I’m currently learning Python, Node.js, and databases  
+- 💞️ I’m looking to collaborate on real-world projects and open-source tools  
+- 📫 How to reach me: edmondkagramanyan@gmail.com or telegram @lztget
