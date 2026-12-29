@@ -2,4 +2,4 @@
 - 👀 I’m interested in backend development and building server-side logic  
 - 🌱 I’m currently learning Python, Node.js, and databases  
 - 💞️ I’m looking to collaborate on real-world projects and open-source tools  
-- 📫 How to reach me: edmondkagramanyan@gmail.com or telegram @lztget
+- 📫 How to reach me: edmondkagramanyan@gmail.com
